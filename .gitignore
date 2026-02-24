@@ -1,7 +1,27 @@
-.DS_Store
+# Python / Frappe ignores
+__pycache__/
 *.pyc
-*.egg-info
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Bench / site specific
+*.db
+*.log
+*.sqlite
+sites/
+
+# Editor / OS files
+.DS_Store
+.idea/
+.vscode/
 *.swp
-tags
-node_modules
-__pycache__
+*.swo
+
+# Don't commit generated JSON if you're not using fixtures yet
+# (uncomment if you want to ignore them initially)
+# */doctype/*/*.json
