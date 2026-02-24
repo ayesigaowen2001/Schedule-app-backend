@@ -1,9 +1,9 @@
 [project]
 name = "schedule_backend"
 authors = [
-    { name = "Ayesiga Owen", email = "ayesigaowen2001@gmail.com"}
+    { name = "AYESIGA", email = "ayesigaowen@gmail.com"}
 ]
-description = "shedule your tasks timely"
+description = "Backend API for Schedule Flutter App"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

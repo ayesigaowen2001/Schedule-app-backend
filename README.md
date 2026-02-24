@@ -1,6 +1,6 @@
-### my_schedule
+### Schedule Backend
 
-shedule your tasks timely
+Backend API for Schedule Flutter App
 
 ### Installation
 
@@ -38,4 +38,4 @@ This app can use GitHub Actions for CI. The following workflows are configured:
 
 ### License
 
-apache-2.0
+mit

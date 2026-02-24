@@ -1,9 +1,9 @@
 app_name = "schedule_backend"
-app_title = "my_schedule"
-app_publisher = "Ayesiga Owen"
-app_description = "shedule your tasks timely"
-app_email = "ayesigaowen2001@gmail.com"
-app_license = "apache-2.0"
+app_title = "Schedule Backend"
+app_publisher = "AYESIGA"
+app_description = "Backend API for Schedule Flutter App"
+app_email = "ayesigaowen@gmail.com"
+app_license = "mit"
 
 # Apps
 # ------------------
@@ -15,7 +15,7 @@ app_license = "apache-2.0"
 # 	{
 # 		"name": "schedule_backend",
 # 		"logo": "/assets/schedule_backend/logo.png",
-# 		"title": "my_schedule",
+# 		"title": "Schedule Backend",
 # 		"route": "/schedule_backend",
 # 		"has_permission": "schedule_backend.api.permission.has_app_permission"
 # 	}
